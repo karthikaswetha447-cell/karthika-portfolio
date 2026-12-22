@@ -162,7 +162,7 @@ function App() {
                 <div className="project-number">{project.number}</div>
                 <div className="project-icon"><Icon size={23}/></div>
                 <div className="project-content"><div className="project-type">{project.type}</div><h3>{project.title}</h3><p>{project.description}</p><div className="project-tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div></div>
-                <div className="project-links">{project.link && <a href={project.link} target="_blank" rel="noreferrer" aria-label="Open project"><ExternalLink/></a>}{project.github && <a href={project.github} target="_blank" rel="noreferrer" aria-label="View source code"><Github/></a>}</div>
+                <div className="project-links">{project.link && <a href={project.link} target="_blank" rel="noreferrer" aria-label="Open project"><ExternalLink/></a>}{project.github && <a href={project.github} target="_blank" rel="noreferrer" aria-label="View source code"><Code2/></a>}</div>
               </article>;
             })}
           </div>
