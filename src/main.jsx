@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
-  ArrowDown, ArrowUpRight, Github, Linkedin, Mail, Menu, X, Sparkles,
+  ArrowDown, ArrowUpRight, Mail, Menu, X, Sparkles,
   Code2, Search, Palette, Bot, BriefcaseBusiness, GraduationCap, ExternalLink
 } from "lucide-react";
 import "./style.css";
