@@ -8,13 +8,12 @@ const LI='https://www.linkedin.com/in/karthika-r-916259278'
 const PIN=''
 const roles=['Market Researcher','SEO Specialist','Web Designer','AI Instructor']
 const pages=['About','Education','Experience','Skills','Projects','Contact']
-const KITCHEN=''
 const skills={
 '🔍 Market Research':'Market Research,Business Data Research,Data Collection,Company Research,Business Analysis',
-'💻 Web Design':'HTML,CSS,JavaScript, WordPress,Frontend Web Design',
+'💻 Web Development':'HTML,CSS,JavaScript,WordPress,Frontend Web Development',
 '🎨 Design':'UI/UX Design,Landing Page Design,Figma,Poster Designing',
-'📈 SEO & Digital Marketing':On-Page SEO,Off-Page SEO,Technical SEO,Keyword Research,Competitor Analysis,Blog Write,Link Building,Meta Title Optimization,Meta Description Optimization',
-'🤖 AI & Creative Technologies':'Applied AI,AI Tools,AI Instruction,AI Video Creation,Vibe Coding',
+'📈 SEO & Digital Marketing':'On-Page SEO,Off-Page SEO,Technical SEO,Keyword Research,Competitor Analysis,Blog Writing,Link Building,Meta Title Optimization,Meta Description Optimization',
+'🤖 AI & Creative Technologies':'Applied AI,AI Tools,AI Instruction,AI Video Creation,Vibe Coding,AI Chatbot Development (LLM Integration & Groq API)',
 '🗣️ Languages':'Tamil (Native),English (Working Proficiency)'}
 const jobs=[
 ['AI Instructor','NeuroGen AI Academy','October 2026 – Present',['Working as an Applied AI Instructor.','Teaching Applied AI concepts and practical AI tool applications.','Creating educational content using AI tools.','Working on AI-powered video creation and creative content production.','Exploring AI tools and integrating them into educational workflows.','Developing practical AI learning experiences for students.']],
@@ -46,6 +45,7 @@ const Skills=()=><div className="grid">{Object.entries(skills).map(([g,l],i)=><C
 const projects=[
  ['NeuroChatBot AI','Python, Gradio, Groq API, GPT-OSS-20B, Render','Developed an interactive AI chatbot using Python and Gradio with LLM integration through the Groq API.',['Interactive AI chatbot','LLM integration using Groq API','Developed using Python and Gradio','Code hosted on GitHub','Deployed on Render'],[['Live Demo','https://neurochatbot-ss85.onrender.com'],['GitHub',GH+'/NeurochatBot']]],
  ['SEO for Sowji Papers','SEO and content','Optimised website content and on-page SEO through keyword research, meta tag and heading updates, Blog Writing, competitor analysis and website activities.'],
+]
 const Projects=()=><div className="projects">{projects.map(([n,t,d,f=[],l=[]],i)=><Card key={n} i={i} c="project">
  <div className="cover">{i<2?<img src={i?'./seo.gif':'./ai-network.gif'} alt={i?'Animated SEO ranking chart':'Animated neural network'} loading="lazy"/>:<b className="food" aria-label="Food">🍲 🥗 🍰</b>}</div>
  <h3>{n}</h3><small>{t}</small><p>{d}</p>{f.length>0&&<ul>{f.map(x=><li key={x}>{x}</li>)}</ul>}
