@@ -20,7 +20,7 @@ const jobs=[
 ['SEO & WordPress Website Developer Intern','ProfiQ Digital Marketing Agency','June 2026 – August 2026',['Worked on WordPress website development.','Developed and managed WordPress websites.','Worked on on-page and off-page SEO optimization.','Created website content and performed keyword research.']],
 ['Web Developer Intern','Zaalima Development','Feb 2026 – May 2026',['Developed a static website using HTML, CSS and JavaScript.','Worked on basic website layout and frontend design.','Gained practical experience in web development.']],
 ['Market Researcher','lessburn','Oct 2024 – Jan 2026',['Analyzed company websites and collected business data, including company details, products, services, and market information.','Conducted online research and organized the data for further analysis and business requirements.']]]
-const edu=[['B.E. Computer Science and Engineering','AAA College of Engineering and Technology, Sivakasi','2020 to 2024'],['HSC','The Coronation Girls Hr Sec School, Sivakasi','2019 to 2020'],['SSLC','The Coronation Girls Higher Secondary School, Sivakasi','2017 to 2018']]
+const edu=[['B.E. Computer Science and Engineering','AAA College of Engineering and Technology, Sivakasi','2020 to 2024'],['HSC','The Coronation Girls Higher Secondary School, Sivakasi','2019 to 2020'],['SSLC','The Coronation Girls Higher Secondary School, Sivakasi','2017 to 2018']]
 const Ext=({href,children,c=''})=><a className={c} href={href} target="_blank" rel="noreferrer" aria-label={typeof children==='string'?undefined:href}>{children}</a>
 const up=(d=0)=>({initial:{opacity:0,y:24},animate:{opacity:1,y:0},transition:{duration:.5,delay:d}})
 function Roles(){
@@ -54,7 +54,7 @@ const Contact=()=>{
  const send=e=>{e.preventDefault();const f=new FormData(e.target)
   location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Portfolio message from '+f.get('name'))}&body=${encodeURIComponent(f.get('message')+'\n\nReply to: '+f.get('email'))}`}
  return <div className="contact">
-  <div><p><a href={'mailto:'+EMAIL}>{EMAIL}</a></p><p><a href="tel:+91883873093">+91 883873093</a></p><p>Thiruthangal, Sivakasi, Tamil Nadu{PIN&&' – '+PIN}, India</p><p><Ext href={LI}>LinkedIn</Ext></p><p><Ext href={GH}>GitHub</Ext></p></div>
+  <div><p><a href={'mailto:'+EMAIL}>{EMAIL}</a></p><p><a href="tel:+918838733093">+91 8838733093</a></p><p>Thiruthangal, Sivakasi, Tamil Nadu{PIN&&' 626130 '+PIN}, India</p><p><Ext href={LI}>LinkedIn</Ext></p><p><Ext href={GH}>GitHub</Ext></p></div>
   <form className="card" onSubmit={send}><label>Your name<input name="name" required/></label><label>Your email<input name="email" type="email" required/></label><label>Message<textarea name="message" rows="4" required/></label><button className="btn">Open in email app</button></form></div>}
 const views={About,Education,Experience,Skills,Projects,Contact}
 const icons={GitHub:[GH,'M9 19c-5 1.5-5-2.5-7-3m14 6v-4c0-1-.3-2-1-2.500 3-.4 6-1.500 6-7a5 5 0 0 0-1.500-3.500 5 5 0 0 0-.1-3.500s-1.200-.4-3.900 1.500a13 13 0 0 0-7 0C5.800.6 4.600 1 4.600 1a5 5 0 0 0-.1 3.500A5 5 0 0 0 3 8c0 5.500 3 6.600 6 7-.700.6-1 1.500-1 2.500v4'],
