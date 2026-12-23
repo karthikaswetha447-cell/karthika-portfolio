@@ -11,9 +11,9 @@ const pages=['About','Education','Experience','Skills','Projects','Contact']
 const KITCHEN=''
 const skills={
 '🔍 Market Research':'Market Research,Business Data Research,Data Collection,Company Research,Business Analysis',
-'💻 Web Development':'HTML,CSS,JavaScript,WordPress,Frontend Web Design,Website Development',
-'🎨 Design':'UI/UX Design,Figma,Poster Designing',
-'📈 SEO & Digital Marketing':'SEO & Digital Marketing,On-Page SEO,Off-Page SEO,Technical SEO,Keyword Research,Competitor Analysis,Content Creation,Link Building,Meta Title Optimization,Meta Description Optimization',
+'💻 Web Design':'HTML,CSS,JavaScript, WordPress,Frontend Web Design',
+'🎨 Design':'UI/UX Design,Landing Page Design,Figma,Poster Designing',
+'📈 SEO & Digital Marketing':On-Page SEO,Off-Page SEO,Technical SEO,Keyword Research,Competitor Analysis,Blog Write,Link Building,Meta Title Optimization,Meta Description Optimization',
 '🤖 AI & Creative Technologies':'Applied AI,AI Tools,AI Instruction,AI Video Creation,Vibe Coding',
 '🗣️ Languages':'Tamil (Native),English (Working Proficiency)'}
 const jobs=[
@@ -21,7 +21,7 @@ const jobs=[
 ['SEO & WordPress Website Developer Intern','ProfiQ Digital Marketing Agency','June 2026 – August 2026',['Worked on WordPress website development.','Developed and managed WordPress websites.','Worked on on-page and off-page SEO optimization.','Created website content and performed keyword research.']],
 ['Web Developer Intern','Zaalima Development','Feb 2026 – May 2026',['Developed a static website using HTML, CSS and JavaScript.','Worked on basic website layout and frontend design.','Gained practical experience in web development.']],
 ['Market Researcher','lessburn','Oct 2024 – Jan 2026',['Analyzed company websites and collected business data, including company details, products, services, and market information.','Conducted online research and organized the data for further analysis and business requirements.']]]
-const edu=[['B.E. Computer Science and Engineering','AAA College of Engineering and Technology, Sivakasi','2020 to 2024'],['HSC','The Coronation Girls Hr Sec School','2019 to 2020'],['SSLC','Karnesh Girls Higher Secondary School, Sivakasi','2017 to 2018']]
+const edu=[['B.E. Computer Science and Engineering','AAA College of Engineering and Technology, Sivakasi','2020 to 2024'],['HSC','The Coronation Girls Hr Sec School, Sivakasi','2019 to 2020'],['SSLC','The Coronation Girls Higher Secondary School, Sivakasi','2017 to 2018']]
 const Ext=({href,children,c=''})=><a className={c} href={href} target="_blank" rel="noreferrer" aria-label={typeof children==='string'?undefined:href}>{children}</a>
 const up=(d=0)=>({initial:{opacity:0,y:24},animate:{opacity:1,y:0},transition:{duration:.5,delay:d}})
 function Roles(){
@@ -44,9 +44,8 @@ const Education=()=><div className="grid">{edu.map(([a,b,c],i)=><Card key={a} i=
 const Experience=()=><div className="line">{jobs.map(([r,c,w,l],i)=><Card key={c} i={i}><h3>{r}, {c}</h3><small>{w}</small><ul>{l.map(x=><li key={x}>{x}</li>)}</ul></Card>)}</div>
 const Skills=()=><div className="grid">{Object.entries(skills).map(([g,l],i)=><Card key={g} i={i}><h3>{g}</h3><div className="tags">{l.split(',').map(x=><span key={x}>{x}</span>)}</div></Card>)}</div>
 const projects=[
- ['NeuroChatBot AI','Python, Gradio, Groq API, GPT-OSS-20B','Developed an interactive AI chatbot using Python and Gradio with LLM integration through the Groq API.',['Interactive AI chatbot','LLM integration using Groq API','Developed using Python and Gradio','Code hosted on GitHub','Deployed on Render'],[['Live Demo','https://neurochatbot-ss85.onrender.com'],['GitHub',GH+'/NeurochatBot']]],
- ['SEO for Sowji Papers','SEO and content','Optimised website content and on-page SEO through keyword research, meta tag and heading updates, content creation, competitor analysis and website activities.'],
- ["Karthika's Kitchen",'HTML, CSS, JavaScript','A simple, responsive food and recipe website created using HTML, CSS, and JavaScript.',[],[['Visit Website',KITCHEN]]]]
+ ['NeuroChatBot AI','Python, Gradio, Groq API, GPT-OSS-20B, Render','Developed an interactive AI chatbot using Python and Gradio with LLM integration through the Groq API.',['Interactive AI chatbot','LLM integration using Groq API','Developed using Python and Gradio','Code hosted on GitHub','Deployed on Render'],[['Live Demo','https://neurochatbot-ss85.onrender.com'],['GitHub',GH+'/NeurochatBot']]],
+ ['SEO for Sowji Papers','SEO and content','Optimised website content and on-page SEO through keyword research, meta tag and heading updates, Blog Writing, competitor analysis and website activities.'],
 const Projects=()=><div className="projects">{projects.map(([n,t,d,f=[],l=[]],i)=><Card key={n} i={i} c="project">
  <div className="cover">{i<2?<img src={i?'./seo.gif':'./ai-network.gif'} alt={i?'Animated SEO ranking chart':'Animated neural network'} loading="lazy"/>:<b className="food" aria-label="Food">🍲 🥗 🍰</b>}</div>
  <h3>{n}</h3><small>{t}</small><p>{d}</p>{f.length>0&&<ul>{f.map(x=><li key={x}>{x}</li>)}</ul>}
